@@ -17,8 +17,6 @@ public sealed class SomeObjectProvider
     private static SomeObject CreateMyObject(MyKey key)
     {
         // Slow and/or memory-intense factory function
-        #region Implementation
         throw new NotImplementedException();
-        #endregion
     }
 }

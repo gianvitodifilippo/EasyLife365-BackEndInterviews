@@ -15,8 +15,6 @@ public class MyService(SomeObjectProvider provider)
 
     private static Task DoSomeWorkAsync(CancellationToken cancellationToken = default)
     {
-        #region Implementation
         throw new NotImplementedException();
-        #endregion
     }
 }
